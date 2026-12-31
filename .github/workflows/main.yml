@@ -28,3 +28,4 @@ jobs:
           gh release create v${{ github.run_number }} AshirCar-${{ github.run_number }}.apk --title "Ashir Car ${{ github.run_number }}" --notes "New build"
         env:
           GH_TOKEN: ${{ github.token }}
+          
